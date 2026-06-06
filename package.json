@@ -1,0 +1,40 @@
+{
+  "name": "cozy-dialogue",
+  "version": "1.0.0",
+  "description": "Install the cozy-dialogue Claude skill — write soft, warm, funny Animal-Crossing-style character dialogue (single lines or full multi-character scenes).",
+  "bin": {
+    "cozy-dialogue": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "SKILL.md",
+    "references/",
+    "data/",
+    "evals/"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "claude-skill",
+    "skill",
+    "animal-crossing",
+    "dialogue",
+    "game-writing",
+    "npc",
+    "cozy",
+    "writing"
+  ],
+  "author": "Otherdays Studio",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OtherdaysStudio/cozy-dialogue.git"
+  },
+  "homepage": "https://github.com/OtherdaysStudio/cozy-dialogue#readme",
+  "bugs": {
+    "url": "https://github.com/OtherdaysStudio/cozy-dialogue/issues"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

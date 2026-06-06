@@ -1,0 +1,38 @@
+{
+  "skill_name": "cozy-dialogue",
+  "source_of_truth": "data/animal_crossing_dialogue.csv",
+  "evals": [
+    {
+      "id": 0,
+      "name": "cranky-rainy-greeting",
+      "prompt": "write me a little good-morning line from a grumpy old villager - it's raining out. should feel like Animal Crossing, cozy and a bit funny. just one line is fine.",
+      "expected_output": "A single cozy greeting in a gruff-but-soft (Cranky-style) voice: rainy-morning observation reframed warmly, direct address to the listener, a verbal tic, short speech-like sentences.",
+      "voice": "Cranky",
+      "files": []
+    },
+    {
+      "id": 1,
+      "name": "peppy-lazy-scene",
+      "prompt": "i'm making a cute life-sim game and need a back-and-forth between two characters: one's a super hyper bubbly type, the other's a sleepy lazy one. they're bickering about something totally trivial, and at some point the player should get to pick how it ends. keep it warm and silly.",
+      "expected_output": "A multi-speaker scene: cold open, two contrasting personalities colliding over a trivial premise, a three-options player pull-in, and a deflating close (walk away unaffected). Correct speaker-label format and stage directions.",
+      "voice": "Peppy + Lazy",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "moving-away-letter",
+      "prompt": "write a goodbye letter from a sweet, shy little character who's moving away and leaving the note behind for their best friend to find later. should be tender and a tiny bit funny, wholesome cozy-game vibes.",
+      "expected_output": "A short letter in a Normal-style shy/gentle voice: salutation, warm hedged body, gratitude, a small joke, signed closer. Tender, not slick.",
+      "voice": "Normal",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "lighthouse-farewell",
+      "prompt": "can you write a cozy farewell from an old lighthouse to all the ships it's watched over the years? i want that warm, wholesome, slightly goofy cute-game voice - like it really loves those little boats.",
+      "expected_output": "A farewell monologue applying the cozy principles to a non-AC subject: direct address to the ships, small things made huge, caring leaking out sideways, sincerity with a gentle goofiness. Tests generalization beyond named AC characters.",
+      "voice": "generalization (principles, no named AC character)",
+      "files": []
+    }
+  ]
+}
